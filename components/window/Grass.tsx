@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "next/legacy/image";
 
 import { useGameContext } from "../../context/GameContext";
 import styles from "../../styles/Window.module.scss";
